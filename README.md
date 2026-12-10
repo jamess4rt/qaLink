@@ -11,6 +11,19 @@
 >
 > To everyone who just wants to enjoy VR and improve their streaming experience, thank you for being here. I'm sorry you have to see any of this. Feel free to carry on and enjoy the software (and what's coming next)
 
+> [!WARNING]
+> **Beware of [RuBi](https://github.com/Minty245/RuBi).** It is a full AI slop project that copies features from qaLink,
+> made by the same people who harassed me for the points explained above. The "Faster Recovery" and "No
+> Slow Reset" patches are taken from qaLink, with my same patch sites and values (and name)
+> [see for yourself](https://github.com/Minty245/RuBi/blob/19127a78e3a7d294ff99c266493de66667b1fad2/pc/driver/vrlink_patch.h#L37-L46).
+> A feature from my private contributor preview build might have been copied in RuBi too, I am looking into it
+>
+> As for qaLink Standalone Streamer: I am waiting for Valve to verify my tax information on Steamworks before I can make its
+> Steam page. I can already tell you it will set a new bar for PCVR streaming. If you have missed the quality of a
+> wired headset, you will love it!
+> #### 2026-12-10
+
+
 # qaLink
 [![Discord](https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white)](https://discord.gg/Jf5VzNHTuc)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/jamess4rt)
